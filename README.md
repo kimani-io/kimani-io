@@ -33,4 +33,4 @@ This GitHub is where I make that work visible.
 - Website: [isaac-kimani-portfolio.vercel.app](https://isaac-kimani-portfolio.vercel.app/)
 - LinkedIn: [add your LinkedIn link here]
 
-I'm open to project and programme leadership roles, consulting work, and a good conversation with other PMs.
+I'm open to business operations, project and programme leadership roles, consulting work, and a good conversation with other PMs.
